@@ -69,4 +69,6 @@ class Counter extends React.Component {
 }
 
 const root = createRoot(document.getElementById('root'));
-root.render(React.createElement(Counter));
+root.render(
+	React.createElement('div', null, React.createElement(Counter), React.createElement(Counter)),
+);
